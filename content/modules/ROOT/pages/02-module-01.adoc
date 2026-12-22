@@ -1,0 +1,2 @@
+= Canary Gate
+Detect drift and rollback.
