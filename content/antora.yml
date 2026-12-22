@@ -1,0 +1,5 @@
+name: drift-lab
+title: Drift Lab
+version: 1.0.0
+nav:
+- modules/ROOT/nav.adoc

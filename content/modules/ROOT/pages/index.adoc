@@ -1,0 +1,2 @@
+= Drift Lab
+Catch drift before users do: canary-gated rollback.

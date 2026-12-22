@@ -6,7 +6,7 @@ metadata:
 spec:
   to:
     kind: Service
-    name: {{ include "drift-lab.fullname" . }}-{{ index .Values "drift-canary" | default "router" }}
+    name: {{ include "drift-lab.fullname" . }}-drift-canary
   tls:
     termination: {{ .Values.route.tls.termination }}
 {{- end }}
